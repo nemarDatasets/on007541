@@ -1,4 +1,6 @@
-﻿An ERP Dataset for Multi-Information Identity Authentication
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on007541-blue)](https://doi.org/10.82901/nemar.on007541)
+
+An ERP Dataset for Multi-Information Identity Authentication
 
 This dataset contains EEG recordings collected from 32 healthy adult participants during a multi-information identity authentication experiment. The participants included 16 males and 16 females, aged between 19 and 25 years. The experiment was designed to investigate RSVP-based EEG responses to different identity-related stimuli.
 
