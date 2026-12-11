@@ -1,1 +1,81 @@
-.git/annex/objects/gF/jj/SHA256E-s2011--3f32b4c0409c16d2635749311bbfac8fadb943c390b47879803fd3e15060ac65.yml/SHA256E-s2011--3f32b4c0409c16d2635749311bbfac8fadb943c390b47879803fd3e15060ac65.yml
+data:
+  attributes:
+    types:
+      resourceTypeGeneral: Dataset
+    contributors:
+      - name: Duan Li
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 1
+      - name: Songyu Deng
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 2
+      - name: Yimin Li
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 3
+      - name: Jiaofen Nan
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 4
+      - name: Chunlai Yu
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 5
+      - name: Liqin Yue
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 6
+      - name: Chen Yang
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 7
+      - name: Hongxin Zhang
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 8
+    creators:
+      - name: Duan Li
+        nameType: Personal
+      - name: Songyu Deng
+        nameType: Personal
+      - name: Yimin Li
+        nameType: Personal
+      - name: Jiaofen Nan
+        nameType: Personal
+      - name: Chunlai Yu
+        nameType: Personal
+      - name: Liqin Yue
+        nameType: Personal
+      - name: Chen Yang
+        nameType: Personal
+      - name: Hongxin Zhang
+        nameType: Personal
+    descriptions:
+      - description: N/A
+        descriptionType: Abstract

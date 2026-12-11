@@ -1,0 +1,58 @@
+{
+  "version": "2.0",
+  "dataset_id": "on007541",
+  "source": "openneuro",
+  "source_id": "ds007541",
+  "title": "Multi-identity Information Authentication EEG Dataset",
+  "authors": {
+    "Duan Li": {},
+    "Songyu Deng": {},
+    "Yimin Li": {},
+    "Jiaofen Nan": {},
+    "Chunlai Yu": {},
+    "Liqin Yue": {},
+    "Chen Yang": {},
+    "Hongxin Zhang": {}
+  },
+  "license": "CC0",
+  "dataset_type": "raw",
+  "related_identifiers": [
+    {
+      "identifier": "10.18112/openneuro.ds007541.v1.0.2",
+      "identifier_type": "DOI",
+      "relation_type": "IsIdenticalTo"
+    }
+  ],
+  "pipeline_stage": "seeded",
+  "bids_version": "1.7.0",
+  "recording_modality": [
+    "eeg"
+  ],
+  "datatypes": [
+    "eeg"
+  ],
+  "funding_references": [
+    {
+      "funder_name": "National Natural Science Foundation of China under Grant 62376035"
+    },
+    {
+      "funder_name": "National Natural Science Foundation of China under Grant 62476255"
+    },
+    {
+      "funder_name": "Fundamental Research Funds for the Beijing University of Posts and Telecommunications under Grant 2025AI4S04"
+    },
+    {
+      "funder_name": "Key Science and Technology Program of Henan Province under Grant 262102211027"
+    },
+    {
+      "funder_name": "Key Science and Technology Program of Henan Province under Grant 262102211021"
+    },
+    {
+      "funder_name": "Key Science and Technology Program of Henan Province under Grant 252102211056"
+    },
+    {
+      "funder_name": "Key Science and Technology Program of Henan Province under Grant 252102210002"
+    }
+  ],
+  "acknowledgements": "The authors thank all participants who took part in the EEG experiments."
+}

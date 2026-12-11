@@ -1,1 +1,41 @@
-.git/annex/objects/Fz/3V/SHA256E-s1539--de9dccb499899606d5a9c8c645feec77e79a76efd20fad449946d4201624a0c7.json/SHA256E-s1539--de9dccb499899606d5a9c8c645feec77e79a76efd20fad449946d4201624a0c7.json
+{
+  "Name": "Multi-identity Information Authentication EEG Dataset",
+  "BIDSVersion": "1.7.0",
+  "DatasetType": "raw",
+  "License": "CC0",
+  "Authors": [
+    "Duan Li",
+    "Songyu Deng",
+    "Yimin Li",
+    "Jiaofen Nan",
+    "Chunlai Yu",
+    "Liqin Yue",
+    "Chen Yang",
+    "Hongxin Zhang"
+  ],
+  "Acknowledgements": "The authors thank all participants who took part in the EEG experiments.",
+  "HowToAcknowledge": "Please cite the corresponding dataset paper and the OpenNeuro dataset when using this dataset.",
+  "Funding": [
+    "National Natural Science Foundation of China under Grant 62376035",
+    "National Natural Science Foundation of China under Grant 62476255",
+    "Fundamental Research Funds for the Beijing University of Posts and Telecommunications under Grant 2025AI4S04",
+    "Key Science and Technology Program of Henan Province under Grant 262102211027",
+    "Key Science and Technology Program of Henan Province under Grant 262102211021",
+    "Key Science and Technology Program of Henan Province under Grant 252102211056",
+    "Key Science and Technology Program of Henan Province under Grant 252102210002"
+  ],
+  "EthicsApprovals": [
+    "This study was approved by the Ethics Committee of Beijing University of Posts and Telecommunications. Approval number: BUPT-E-2024008."
+  ],
+  "ReferencesAndLinks": [
+    "OpenNeuro accession number: ds007541"
+  ],
+  "DatasetDOI": "doi:10.18112/openneuro.ds007541.v1.0.2",
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.18112/openneuro.ds007541.v1.0.2",
+      "URL": "https://openneuro.org/datasets/ds007541/versions/1.0.2",
+      "Version": "1.0.2"
+    }
+  ]
+}
