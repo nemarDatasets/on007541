@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "dataset_id": "on007541",
-  "source": "openneuro",
-  "source_id": "ds007541",
+  "pipeline_stage": "validated",
   "title": "Multi-identity Information Authentication EEG Dataset",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Duan Li": {},
     "Songyu Deng": {},
@@ -14,45 +14,91 @@
     "Chen Yang": {},
     "Hongxin Zhang": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds007541.v1.0.2",
       "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on007541",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on007541",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
-  ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.7.0",
-  "recording_modality": [
-    "eeg"
-  ],
-  "datatypes": [
-    "eeg"
   ],
   "funding_references": [
     {
-      "funder_name": "National Natural Science Foundation of China under Grant 62376035"
+      "funder_name": "National Natural Science Foundation of China",
+      "award_number": "62376035"
     },
     {
-      "funder_name": "National Natural Science Foundation of China under Grant 62476255"
+      "funder_name": "National Natural Science Foundation of China",
+      "award_number": "62476255"
     },
     {
-      "funder_name": "Fundamental Research Funds for the Beijing University of Posts and Telecommunications under Grant 2025AI4S04"
+      "funder_name": "Fundamental Research Funds for the Beijing University of Posts and Telecommunications",
+      "award_number": "2025AI4S04"
     },
     {
-      "funder_name": "Key Science and Technology Program of Henan Province under Grant 262102211027"
+      "funder_name": "Key Science and Technology Program of Henan Province",
+      "award_number": "262102211027"
     },
     {
-      "funder_name": "Key Science and Technology Program of Henan Province under Grant 262102211021"
+      "funder_name": "Key Science and Technology Program of Henan Province",
+      "award_number": "262102211021"
     },
     {
-      "funder_name": "Key Science and Technology Program of Henan Province under Grant 252102211056"
+      "funder_name": "Key Science and Technology Program of Henan Province",
+      "award_number": "252102211056"
     },
     {
-      "funder_name": "Key Science and Technology Program of Henan Province under Grant 252102210002"
+      "funder_name": "Key Science and Technology Program of Henan Province",
+      "award_number": "252102210002"
     }
   ],
-  "acknowledgements": "The authors thank all participants who took part in the EEG experiments."
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "36 B (1 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "This dataset contains EEG recordings from 32 healthy adults performing a multi-information identity authentication experiment based on rapid serial visual presentation (RSVP). Participants completed face, name, and verification-image recognition tasks across two sessions, with stimuli shown at 10 Hz. Eight scalp channels were recorded at 1000 Hz with a portable system. The data support ERP analysis, RSVP target detection, EEG-based identity authentication, and brain-computer interface research.",
+  "methods_description": "EEG was recorded with a portable TiTan EEG system at 1000 Hz from eight scalp channels (Fpz, F3, F4, FCz, POz, O1, Oz, O2). Visual stimuli were presented with an RSVP paradigm at 10 Hz, 100 ms per stimulus. Each of 32 participants completed three tasks (face, name, verification-image recognition) in two separate sessions. Data are stored in BrainVision format and organized according to BIDS.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Event-related potentials"
+    },
+    {
+      "term": "RSVP"
+    },
+    {
+      "term": "identity authentication"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "target detection"
+    }
+  ],
+  "source_hash": "e26d9b1f9a481e03bab7509aed330a53304dde339261b8ccf937eefb2bba5ac5"
 }
