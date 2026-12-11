@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multi-identity Information Authentication EEG Dataset",
-  "description": "This dataset contains EEG recordings from 32 healthy adults performing a multi-information identity authentication experiment using rapid serial visual presentation (RSVP) at 10 Hz. Each participant completed face, name, and verification-image recognition tasks across two sessions, yielding event-related potentials for target and non-target identity stimuli. It supports research on ERP analysis, RSVP target detection, EEG-based identity authentication, cross-session evaluation, and brain-computer interface machine learning.",
-  "methods_description": "EEG was recorded with a portable TiTan system at 1000 Hz from eight scalp channels (Fpz, F3, F4, FCz, POz, O1, Oz, O2). Stimuli were shown for 100 ms each in an RSVP paradigm at 10 Hz. Each of 32 participants completed two sessions, each with three tasks. Data are stored in BrainVision format and organized according to BIDS.",
+  "description": "EEG recordings from 32 healthy adults (16 male, 16 female, aged 19-25) collected during a multi-information identity authentication experiment. Participants completed face, name, and verification-image recognition tasks in two sessions, using a 10 Hz rapid serial visual presentation (RSVP) paradigm. The dataset supports ERP analysis, RSVP-based target detection, EEG-based identity authentication, cross-session evaluation, and brain-computer interface machine learning research.",
+  "methods_description": "EEG was recorded with a portable TiTan system at 1000 Hz from eight scalp channels (Fpz, F3, F4, FCz, POz, O1, Oz, O2). Visual stimuli were presented via RSVP at 10 Hz, with each stimulus shown for 100 ms. Each participant completed face, name, and verification-image recognition tasks in two separate sessions. Data are stored in BrainVision format and organized according to BIDS.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -33,7 +33,7 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "target detection"
+      "term": "face recognition"
     }
   ],
   "related_identifiers": [
@@ -100,5 +100,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "e26d9b1f9a481e03bab7509aed330a53304dde339261b8ccf937eefb2bba5ac5"
+  "source_hash": "bfaccd1f0d08c0bca2d0ffa2de5777b46fadd68719d237d7e1f9f993d31281c9"
 }
